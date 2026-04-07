@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+  }
+ 
+.nav-link {
+    font-family: var(--pixel-font);
+}
+ 
+:root {
+        /* Colors */
+        --bg-color: #0b0f0e;
+        --primary-color: #4cff00;
+        --secondary-color: #00ffd5;
+        --text-main: #e6f2ef;
+        --text-nav:  #e6f598;
+      
+        /* Fonts */
+        --pixel-font: 'Press Start 2P', system-ui;
+        --body-font: 'Roboto';
+      
+        /* Font sizes */
+        --fs-small: 0.7rem;
+        --fs-normal: 1.12rem;
+        --fs-large: 1.5rem;
+        --fs-title: 2rem;
+        --fs-xxl: 2.3rem;
+ 
+        /* Font Weight */
+        --font-weight-normal: 400;
+        --font-weight-medium: 500;
+        --font-weight-semibold: 600;
+        --font-weight-bold: 800;
+      
+        /* Radius */
+        --radius-s: 8px;
+        --radius-m: 20px;
+        --radius-circle: 50%;
+ 
+        /* Site max width */
+        --site-max-width: 1500px;
+}
+ 
+ul { list-style: none; }
+a  { text-decoration: none; }
+button { cursor: pointer; border: none; background: none; }
+img { width: 100%; }

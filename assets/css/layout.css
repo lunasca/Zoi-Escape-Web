@@ -1,0 +1,20 @@
+.section-content {
+    margin: 0 auto;
+    padding: 0 50px;
+    max-width: var(--site-max-width);
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-delay {
+    transition-delay: 0.5s;
+}

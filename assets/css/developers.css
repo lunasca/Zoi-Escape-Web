@@ -1,0 +1,328 @@
+/* === DEVELOPERS PAGE SECTION === */
+
+.team-container {
+    width: 100%;
+    background: var(--bg-color);
+    border-top: 1px solid rgba(76, 255, 0, 0.12);
+    padding: 60px 30px 60px;
+    color: var(--text-main);
+    text-align: center;
+}
+
+.team-container .section-content {
+    max-width: 1800px; 
+    margin: 0 auto;
+    padding: 60px 30px 60px;
+}
+
+.team-title {
+    font-family: var(--pixel-font);
+    color: var(--primary-color);
+    font-size: 2rem;
+    margin-bottom: 50px;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.team-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 100%; 
+}
+
+.member-card {
+    border: 1px solid rgba(76, 255, 0, 0.4);
+    background: rgba(76, 255, 0, 0.03);
+    padding: 25px 20px;
+    width: 220px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+ 
+.member-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 25px; height: 25px;
+    border-top: 2px solid var(--primary-color);
+    border-left: 2px solid var(--primary-color);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+ 
+.member-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; right: 0;
+    width: 25px; height: 25px;
+    border-bottom: 2px solid var(--primary-color);
+    border-right: 2px solid var(--primary-color);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+ 
+.member-card:hover::before,
+.member-card:hover::after {
+    opacity: 1;
+}
+ 
+.member-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 25px rgba(76, 255, 0, 0.25), inset 0 0 30px rgba(76, 255, 0, 0.03);
+    transform: translateY(-6px);
+    background: rgba(76, 255, 0, 0.06);
+}
+ 
+.photo-container {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 15px auto;
+    border: 2px solid rgba(76, 255, 0, 0.3);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+ 
+.member-card:hover .photo-container {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 15px rgba(76, 255, 0, 0.4);
+}
+ 
+.photo-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(20%);
+    transition: filter 0.3s ease;
+}
+ 
+.member-card:hover .photo-container img {
+    filter: grayscale(0%);
+}
+ 
+.member-card h3 {
+    font-family: var(--body-font);
+    font-size: 0.85rem;
+    margin: 10px 0 6px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-main);
+}
+ 
+.member-card p {
+    font-family: var(--body-font);
+    font-size: 0.65rem;
+    color: var(--primary-color);
+    opacity: 0.85;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.team-section-divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(76, 255, 0, 0.5), transparent);
+    margin: 60px 0 0 0;
+    box-shadow: 0 0 10px rgba(76, 255, 0, 0.3);
+}
+
+.web-team-title {
+    font-family: var(--pixel-font);
+    color: #FBFF00;
+    font-size: 2rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.web-member-card {
+    border: 1px solid rgba(251, 255, 0, 0.4);
+    background: rgba(251, 255, 0, 0.02);
+    padding: 25px 20px;
+    width: 220px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+ 
+.web-member-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 25px; height: 25px;
+    border-top: 2px solid #FBFF00;
+    border-left: 2px solid #FBFF00;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+ 
+.web-member-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; right: 0;
+    width: 25px; height: 25px;
+    border-bottom: 2px solid #FBFF00;
+    border-right: 2px solid #FBFF00;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+ 
+.web-member-card:hover::before,
+.web-member-card:hover::after {
+    opacity: 1;
+}
+ 
+.web-member-card:hover {
+    border-color: #FBFF00;
+    box-shadow: 0 0 25px rgba(251, 255, 0, 0.2), inset 0 0 30px rgba(251, 255, 0, 0.03);
+    transform: translateY(-6px);
+    background: rgba(251, 255, 0, 0.05);
+}
+ 
+.web-member-card .photo-container {
+    border: 2px solid rgba(251, 255, 0, 0.3);
+}
+ 
+.web-member-card:hover .photo-container {
+    border-color: #FBFF00;
+    box-shadow: 0 0 15px rgba(251, 255, 0, 0.4);
+}
+ 
+.web-member-card h3 {
+    font-family: var(--body-font);
+    font-size: 0.85rem;
+    margin: 10px 0 6px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-main);
+}
+ 
+.web-member-card p {
+    font-family: var(--body-font);
+    font-size: 0.65rem;
+    color: #FBFF00;
+    opacity: 0.85;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+@media screen and (max-width: 1024px) {
+    *, *::before, *::after {
+        box-sizing: border-box;
+    }
+
+    html, body {
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    .section-content {
+        padding-left: 40px !important;
+        padding-right: 40px !important;
+        width: 100%;
+    }
+
+    .team-container {
+        padding: 20px 0;
+    }
+
+    .team-title {
+        font-size: 1rem; 
+        margin-bottom: 30px;
+        line-height: 1.3;
+    }
+
+    .web-team-title{
+        font-size: 1rem; 
+        margin-bottom: 30px;
+        line-height: 1.3;
+        margin-top: 10px;
+    }
+
+    .team-grid {
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        gap: 15px;
+    }
+
+    .member-card, 
+    .web-member-card {
+        width: 80%; 
+        max-width: 330px; 
+        padding: 20px 15px;
+    }
+
+    .photo-container {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 10px;
+    }
+
+    .member-card h3, 
+    .web-member-card h3 {
+        font-size: 0.9rem; 
+        letter-spacing: 0.5px;
+    }
+
+    .member-card p, 
+    .web-member-card p {
+        font-size: 0.7rem;
+        letter-spacing: 1px;
+    }
+
+    .team-section-divider {
+        margin: 40px 0;
+        width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .member-card:hover {
+        border-color: rgba(76, 255, 0, 0.4) !important;
+        box-shadow: none !important;
+        transform: none !important;
+        background: rgba(76, 255, 0, 0.03) !important;
+    }
+
+    .member-card:hover::before,
+    .member-card:hover::after {
+        opacity: 0 !important;
+    }
+
+    .member-card:hover .photo-container {
+        border-color: rgba(76, 255, 0, 0.3) !important;
+        box-shadow: none !important;
+    }
+
+    .member-card:hover .photo-container img {
+        filter: grayscale(20%) !important;
+    }
+
+    .web-member-card:hover {
+        border-color: rgba(251, 255, 0, 0.4) !important;
+        box-shadow: none !important;
+        transform: none !important;
+        background: rgba(251, 255, 0, 0.02) !important;
+    }
+
+    .web-member-card:hover::before,
+    .web-member-card:hover::after {
+        opacity: 0 !important;
+    }
+
+    .web-member-card:hover .photo-container {
+        border-color: rgba(251, 255, 0, 0.3) !important;
+        box-shadow: none !important;
+    }
+
+    .web-member-card:hover .photo-container img {
+        filter: grayscale(20%) !important;
+    }
+}

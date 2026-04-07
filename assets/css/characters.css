@@ -1,0 +1,297 @@
+/* === CHARACTER PAGE SECTION === */
+
+.character-section {
+    width: 100%;
+     background: var(--bg-color);
+    border-top: 1px solid rgba(76, 255, 0, 0.12);
+    padding: 60px 30px 60px;
+    color: var(--text-main);
+}
+
+.character-section .section-content {
+    padding: 60px 30px 60px;
+}
+
+.char-main-title {
+    font-family: var(--pixel-font);
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+    line-height: 60px;
+}
+
+.section-margin { margin-top: 80px; }
+
+.glow-text { color: #4cff00; text-shadow: 0 0 15px rgba(76, 255, 0, 0.6); }
+.danger-text { color: #ff4400; text-shadow: 0 0 15px rgba(255, 68, 0, 0.4); }
+.boss-text { color: #FBFF00; }
+
+.protagonist-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(76, 255, 0, 0.2);
+    padding: 40px;
+    border-radius: 8px;
+}
+
+.pixel-art {
+    image-rendering: pixelated;
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.char-display-box {
+    width: 350px;
+    height: 400px;
+    flex: 1;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border: 2px dashed #4cff00;
+    text-align: center;
+}
+
+.char-display-box img {
+    width: 100%;      
+    height: 100%;     
+    object-fit: contain; 
+    display: block;
+}
+
+.char-details { flex: 2; }
+.char-flavor { 
+    font-size: 1.2rem;
+    font-family: var(--body-font);
+    color: var(--text-main); 
+    margin-bottom: 30px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.stat-item {
+    font-family: var(--body-font);
+    font-size: 1rem;
+    color: #4cff00;
+    background: rgba(76, 255, 0, 0.05);
+    padding: 10px;
+    border-left: 3px solid #4cff00;
+}
+
+.enemy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.enemy-card {
+    background: rgba(255, 68, 0, 0.02);
+    border: 1px solid rgba(255, 68, 0, 0.2);
+    padding: 30px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.enemy-card img {
+    height: 200px; 
+    width: auto;
+    margin-bottom: 15px;
+    image-rendering: pixelated;
+}
+
+.enemy-card:hover {
+    background: rgba(255, 68, 0, 0.08);
+    transform: translateY(-10px);
+}
+
+.enemy-card:hover img {
+    filter: drop-shadow(0 0 12px #ff4400);
+    transform: translateY(-5px);
+}
+
+.enemy-card h3 { 
+    font-family: var(--pixel-font);
+    font-size: 0.9rem;
+    color: #ff4400; 
+    margin: 15px 0; 
+}
+
+.enemy-card p {
+    font-family: var(--body-font);
+    font-size: 0.95rem;
+    color: var(--text-main);
+    line-height: 1.4;
+}
+
+.boss-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.boss-card {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 204, 0, 0.03);
+    border: 1px solid rgba(255, 204, 0, 0.2);
+    padding: 30px;
+    gap: 10px;
+    transition: all 0.3s ease-in-out; 
+    cursor: pointer;
+}
+
+.boss-card img {
+    height: 200px; 
+    width: auto;
+    object-fit: contain;
+}
+
+.boss-info h3 { 
+    font-family: var(--pixel-font);
+    font-size: 0.9rem;
+    color: #FBFF00; 
+    margin-bottom: 10px; 
+}
+
+.boss-info p {
+    font-family: var(--body-font);
+    font-size: 0.9rem;
+    color: var(--text-main);
+    line-height: 1.4;
+}
+
+.boss-card:hover {
+    background: rgba(255, 204, 0, 0.1);
+    border-color: #FBFF00; 
+    transform: scale(1.03); 
+    box-shadow: 0 0 20px rgba(255, 204, 0, 0.3); 
+}
+
+.boss-card:hover img {
+    filter: drop-shadow(0 0 8px #FBFF00);
+    transform: translateY(-5px);
+}
+
+@media screen and (max-width: 1024px) {
+    *, *::before, *::after {
+        box-sizing: border-box;
+    }
+
+    html, body {
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    .section-content {
+        padding-left: 40px !important;
+        padding-right: 40px !important;
+        width: 100%;
+    }
+
+    .character-section {
+        padding: 20px 0;
+    }
+
+    .char-main-title {
+        font-size: 1rem;
+        line-height: 1.3;
+        text-align: center;
+        margin-bottom: 50px;
+        gap: 10px !important;
+        margin-top: 0 !important;
+    }
+    
+    .protagonist-wrapper {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .char-display-box {
+        width: 100%;
+        max-width: 240px;
+        height: 300px;
+        margin: 0 auto;
+    }
+
+    .char-flavor {
+        font-size: 0.8rem;
+        line-height: 1.3;
+        text-align: center;
+    }
+
+    .stat-item{
+        font-size: 0.9rem;
+        text-align: left;
+    }
+
+    .enemy-grid, .boss-grid {
+        gap: 10px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 1fr;
+    }
+
+    .enemy-card, .boss-card {
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: 100%;
+    }
+
+    .enemy-card img, .boss-card img {
+        height: 100px;
+        width: auto;
+        margin-bottom: 10px;
+        object-fit: contain;
+    }
+
+    .enemy-card h3, .boss-info h3 {
+        font-size: 0.9rem;
+        line-height: 1.3;
+        margin-bottom: 8px;
+    }
+
+    .enemy-card p, .boss-info p {
+        font-size: 0.8rem;
+        line-height: 1.4;
+        
+    }
+    .enemy-card:hover,
+    .enemy-card.is-active {
+        background: rgba(255, 68, 0, 0.02) !important;
+        transform: none !important;
+        border-color: rgba(255, 68, 0, 0.2) !important;
+        box-shadow: none !important;
+    }
+
+    .enemy-card:hover img,
+    .enemy-card.is-active img {
+        filter: none !important;
+        transform: none !important;
+    }
+
+    .boss-card:hover,
+    .boss-card.is-active {
+        background: rgba(255, 204, 0, 0.03) !important;
+        transform: none !important;
+        border-color: rgba(255, 204, 0, 0.2) !important;
+        box-shadow: none !important;
+    }
+
+    .boss-card:hover img,
+    .boss-card.is-active img {
+        filter: none !important;
+        transform: none !important;
+    }
+
+    
+}  

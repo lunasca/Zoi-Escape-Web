@@ -1,0 +1,182 @@
+/* === HEADER SECTION === */
+ 
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+}
+ 
+header .navbar {
+    display: flex;
+    padding: 20px 0;
+    align-items: center;
+    justify-content: space-between;
+}
+ 
+.navbar .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-decoration: none;
+    width: auto;
+}
+ 
+.navbar .nav-logo img {
+    width: 60px;
+    height: auto;
+    object-fit: contain;
+    margin-top: 10px;
+}
+ 
+.navbar .nav-logo .logo-text {
+    font-family: var(--pixel-font);
+    color: var(--text-main);
+    font-size: 1.2rem;
+    margin-top: 10px;
+    white-space: nowrap;
+    letter-spacing: 1px;
+}
+
+.navbar .nav-logo .logo-text:hover {
+    color: var(--primary-color);
+    text-shadow: 0 0 10px var(--primary-color), 2px 2px 0px #000;
+}
+
+.navbar .nav-menu {
+    display: flex;
+    margin-top: 10px;
+    gap: 10px;
+}
+ 
+.navbar .nav-menu .nav-link {
+    padding: 10px 20px;
+    color: var(--text-main);
+    font-size: 14px;
+    font-weight: var(--font-weight-bold);
+    letter-spacing: 2px;
+    border-radius: var(--radius-m);
+    transition: 0.3s ease;
+}
+ 
+.navbar .nav-menu .nav-link:hover {
+    color: var(--bg-color);
+    background: var(--primary-color);
+    box-shadow: 0 0 15px var(--primary-color);
+}
+ 
+.navbar :where(#menu-close-button, #menu-open-button) {
+    display: none;
+}
+
+@media screen and (max-width: 1024px) {
+    :root {
+        --fs-normal: 1rem;
+        --fs-large: 1.3rem;
+        --fs-title: 1.5rem;
+        --fs-xxl: 1.8rem;
+    }
+ 
+    body.show-mobile-menu {
+        overflow: hidden;
+    }
+ 
+    body.show-mobile-menu header::before {
+        content: "";
+        position: fixed;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 100%;
+        backdrop-filter: blur(5px);
+        background: rgba(0, 0, 0, 0.2);
+    }
+ 
+    body.show-mobile-menu::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        backdrop-filter: blur(8px);
+        background: rgba(0, 0, 0, 0.4);
+        z-index: 999;
+    }
+ 
+    header {
+        backdrop-filter: blur(10px);
+        background: rgba(0, 0, 0, 0.4);
+    }
+
+    .navbar :where(#menu-close-button, #menu-open-button) {
+        display: block;
+        font-size: var(--fs-large);
+        z-index: 1001;
+    }
+ 
+    body.show-mobile-menu #menu-open-button {
+        display: none;
+    }
+ 
+    .navbar #menu-close-button {
+        color: var(--text-main);
+        position: absolute;
+        left: 25px;
+        right: auto;
+        top: 25px;
+    }
+ 
+    .navbar #menu-close-button:hover {
+        color: var(--primary-color);
+        text-shadow: 0 0 10px var(--primary-color), 2px 2px 0px #000;
+    }
+ 
+    .navbar #menu-open-button {
+        color: var(--text-main);
+    }
+ 
+    .navbar #menu-open-button:hover {
+        color: var(--primary-color);
+        text-shadow: 0 0 10px var(--primary-color), 2px 2px 0px #000;
+    }
+
+    
+    .navbar .nav-menu {
+        display: flex;
+        position: fixed;
+        right: -300px;
+        left: auto;
+        top: 0;
+        width: 300px;
+        height: 100vh;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 100px;
+        background: var(--bg-color);
+        transition: right 0.3s ease;
+        z-index: 1000;
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .navbar .nav-logo img {
+        width: 40px;
+    }
+
+    .navbar .nav-logo .logo-text {
+        font-size: 0.8rem;
+    }
+ 
+    body.show-mobile-menu .navbar .nav-menu {
+        right: 0;
+        left: auto;
+    }
+ 
+    .navbar .nav-menu .nav-link {
+        color: var(--text-main);
+        display: block;
+        margin-top: 15px;
+        font-size: 0.8rem;
+    }
+
+}
